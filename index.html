@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЧВК «ПУШИСТЫЙ БАСТИОН» | Тактический Рекрутинг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 БАСТИОН ФУРРЯШЕК // СВО</div>
+    <nav>
+        <a href="#perks">Обеспечение</a>
+        <a href="#gallery">Архив</a>
+        <a href="#specs">Специализации</a>
+        <a href="#calc">Калькулятор</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <div class="badge">Набор в тактическое подразделение «Волчья Стая»</div>
+    <h1>Служба по контракту<br>для своих. <span class="highlight">Без компромиссов.</span></h1>
+    <p>Специализированный отряд операторов БПЛА, связистов и разведки. Понимаем твой вайб, уважаем позывной и обеспечиваем лучшей тактической экипировкой.</p>
+    <button class="btn-primary" id="openModalBtn">Подать анкету в штаб</button>
+</div>
+
+<section id="perks">
+    <h2 class="section-title">Тактическое <span>обеспечение</span></h2>
+    <div class="grid">
+        <div class="card">
+            <div class="card-icon">🎧</div>
+            <h3>Кастомная экипировка</h3>
+            <p>Шлемы с адаптацией под уши, активные наушники с шумодавом, разгрузки в мультикаме и велкро-панели под любые шевроны.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">🦊</div>
+            <h3>Своя стая</h3>
+            <p>Никакого токсичного официоза. Слаживание проходит в дружелюбном коллективе единомышленников с общим культурным кодом.</p>
+        </div>
+        <div class="card">
+            <div class="card-icon">📡</div>
+            <h3>Высокотехнологичный фронт</h3>
+            <p>Упор на работу с дронами, РЭБ, цифровую связь и киберразведку. Твои навыки в IT и гейминге здесь конвертируются в результат.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="gallery">
+    <h2 class="section-title">Тактический <span>архив</span></h2>
+    
+
+    <div class="gallery-controls">
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">Все файлы</button>
+            <button class="filter-btn" data-filter="gear">Экипировка</button>
+            <button class="filter-btn" data-filter="squad">Стая</button>
+            <button class="filter-btn" data-filter="patches">Шевроны</button>
+        </div>
+        <button class="btn-secondary" id="openUploadBtn">+ Загрузить пикчу</button>
+    </div>
+
+ 
+    <div class="gallery-grid" id="galleryGrid">
+       
+        <div class="gallery-item" data-category="gear">
+            <div class="img-wrapper">
+                <img src="c:\Users\user\Downloads\images (8).jpg" alt="Кастомный тактический шлем">
+            </div>
+            <div class="gallery-caption">
+                <span class="tag">Экипировка</span>
+                <h4>Шлем «Волк-М2» с прорезями</h4>
+            </div>
+        </div>
+
+      
+        <div class="gallery-item" data-category="squad">
+            <div class="img-wrapper">
+                <img src="c:\Users\user\Downloads\1648288356_7-abrakadabra-fun-p-furri-voennie-37.jpg" alt="Бойцы на полигоне">
+            </div>
+            <div class="gallery-caption">
+                <span class="tag">Стая</span>
+                <h4>Слаживание на полигоне</h4>
+            </div>
+        </div>
+
+      
+        <div class="gallery-item" data-category="patches">
+            <div class="img-wrapper">
+                <img src="c:\Users\user\Downloads\images (11).jpg" alt="Тактический шеврон">
+            </div>
+            <div class="gallery-caption">
+                <span class="tag">Шевроны</span>
+                <h4>Патч подразделения «Фурбои-РЭБ»</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="specs">
+    <h2 class="section-title">Востребованные <span>роли</span></h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Оператор FPV / БПЛА</h3>
+            <p>Разведка с воздуха, корректировка и пилотирование. Обучаем с нуля на современных симуляторах перед выездом.</p>
+        </div>
+        <div class="card">
+            <h3>Специалист РЭБ и связи</h3>
+            <p>Настройка закрытых каналов связи, работа с анализаторами спектра и прикрытие группы от вражеских птичек.</p>
+        </div>
+        <div class="card">
+            <h3>Тактический медик</h3>
+            <p>Стабилизация, эвакуация и забота о личном составе стаи. Полная комплектация аптечек первого и второго эшелона.</p>
+        </div>
+    </div>
+</section>
+
+<section id="calc">
+    <h2 class="section-title">Калькулятор <span>довольствия</span></h2>
+    <div class="calc-box">
+        <div class="form-group">
+            <label for="role">Выберите специализацию:</label>
+            <select id="role">
+                <option value="210000">Стрелок / Обеспечение (базовая ставка)</option>
+                <option value="240000">Связист / Специалист РЭБ</option>
+                <option value="260000">Оператор БПЛА / FPV</option>
+                <option value="250000">Тактический медик</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="months">Срок контракта (месяцев):</label>
+            <select id="months">
+                <option value="6">6 месяцев</option>
+                <option value="12" selected>12 месяцев (+ повышенная единовременная)</option>
+                <option value="24">24 месяца (максимальный бонус)</option>
+            </select>
+        </div>
+        <div class="form-group checkbox-group">
+            <input type="checkbox" id="droneBonus">
+            <label for="droneBonus">Есть опыт пилотирования FPV / знание Linux (+35 000 ₽/мес)</label>
+        </div>
+        <div class="result-display">
+            <div>
+                <div class="result-label">Ориентировочно за весь срок (с учетом выплат):</div>
+                <div class="result-sublabel" id="bonusInfo">*Включая подъемные 800 000 ₽</div>
+            </div>
+            <div class="result-sum" id="totalPay">3 520 000 ₽</div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Тактическое сообщество «ПУШИСТЫЙ БАСТИОН». Все права защищены.</p>
+    <p class="footer-note">Дизайн-прототип интерфейса рекрутингового портала.</p>
+</footer>
+
+
+<div class="modal" id="applyModal">
+    <div class="modal-content">
+        <span class="close-btn" id="closeModalBtn">&times;</span>
+        <h2 class="modal-title">Анкета кандидата</h2>
+        <form id="recruitForm">
+            <div class="form-group">
+                <label for="callsign">Ваш позывной / Никнейм:</label>
+                <input type="text" id="callsign" placeholder="Например: Лис-01" required>
+            </div>
+            <div class="form-group">
+                <label for="species">Вид фурсоны (для подбора кастомного шеврона):</label>
+                <input type="text" id="species" placeholder="Волк, Дракон, Протоген..." required>
+            </div>
+            <div class="form-group">
+                <label for="contact">Контакт в Telegram / Matrix:</label>
+                <input type="text" id="contact" placeholder="@username" required>
+            </div>
+            <button type="submit" class="btn-primary full-width">Отправить в штаб</button>
+        </form>
+    </div>
+</div>
+
+<div class="modal" id="uploadModal">
+    <div class="modal-content">
+        <span class="close-btn" id="closeUploadBtn">&times;</span>
+        <h2 class="modal-title">Добавить фото в архив</h2>
+        <form id="uploadForm">
+            <div class="form-group">
+                <label for="imgTitle">Название / Описание:</label>
+                <input type="text" id="imgTitle" placeholder="Например: Мой разгруз" required>
+            </div>
+            <div class="form-group">
+                <label for="imgCategory">Категория:</label>
+                <select id="imgCategory">
+                    <option value="gear">Экипировка</option>
+                    <option value="squad">Стая</option>
+                    <option value="patches">Шевроны</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="imgFile">Выберите файл (JPG, PNG, WEBP):</label>
+                <input type="file" id="imgFile" accept="image/*" required>
+            </div>
+            <div class="preview-box" id="previewBox" style="display: none;">
+                <img id="imgPreview" src="" alt="Предпросмотр">
+            </div>
+            <button type="submit" class="btn-primary full-width">Опубликовать</button>
+        </form>
+    </div>
+</div>
+
+
+<div class="modal" id="lightboxModal">
+    <span class="close-btn lightbox-close" id="closeLightboxBtn">&times;</span>
+    <div class="lightbox-content">
+        <img id="lightboxImg" src="" alt="Увеличенное фото">
+        <p id="lightboxCaption"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
